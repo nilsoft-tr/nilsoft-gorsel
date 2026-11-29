@@ -66,3 +66,9 @@ Bunlar reklam görselidir; Mustafa sponsorlu olarak kendisi paylaşır, Metricoo
 - Cum 04.12.2026 10:00 gönderi + 13:00 hikâye: merkez şeması, açık zemin (`reklam/hepsi_tek_pdks_3_merkez_semasi_*`) — planlandı.
 - Aurora (`reklam/hepsi_tek_pdks_1_aurora_*`) akışta henüz kullanılmadı; Mustafa isterse sonraki haftalardan birinde kullanılır.
 Bu hafta (30.11–04.12) haftalık göreve yalnız Çarşamba kalır; o gün "hepsi tek PDKS'de" konusu tekrarlanmaz, tek bir modül anlatılır ve sarı ile açık zemin dışında bir palet seçilir.
+
+## Modül hikâye serisi (29.11.2026) — `hikaye_seri/`
+Mustafa'nın isteği: "Instagram için daha da değişik şeyler; her modül resmiyle birlikte hikâye olarak." 11 kare (1080x1920), her biri ayrı renk ve düzende:
+00 kapak (lacivert, renkli karolar) · 01 QR ile giriş-çıkış (antrasit + neon yeşil; konum, sahte GPS, saat değiştirme kontrolü) · 02 Saha Personeli Modu (petrol + mercan; konumun adıyla kayıt) · 03 Personel Mobil (açık mint) · 04 Yönetici Mobil (gece mavisi + camgöbeği) · 05 Dinamik QR (bordo + altın; 10 sn'de bir yenilenir) · 06 Patron Ekranı (turuncu; gerçek ekran) · 07 SGK Raporları (kâğıt + kırmızı mühür) · 08 Servis Planlama (kobalt + sarı; gerçek harita) · 09 Yıllık İzin Planlama (turkuaz + kum) · 10 Vardiya Planlama (açık zemin, üç vardiya rengi).
+Kod: `sablon/hikaye_seri.py` + `sablon/seri2.py` (yanında `izin_v3.py`, logolar, `patron_ekrani.png`, `servis_harita.png` ve `pip install qrcode` gerekir). Telefon, tablet ve çizelge ekranları temsilî çizimdir; Mustafa gerçek ekran görüntüsü gönderirse onunla değiştirilir.
+Bu kareler Mustafa onay vermeden planlanmaz; yalnız o isterse hikâye olarak (type STORY) yayınlanır.
