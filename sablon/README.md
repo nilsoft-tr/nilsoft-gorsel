@@ -52,6 +52,9 @@ Palet günlüğü (arka arkaya aynı palet kullanma, yenisini buraya ekle):
 - 25.11 Servis Planlama: zümrüt gece
 - 26.11 SGK Raporları: krem + bordo
 - 27.11 Yıllık İzin Planlama: mor + güneş sarısı
+- 30.11 Hepsi tek PDKS'de: sarı-siyah (reklam görseli)
+- 02.12 Uyarı Zili: gece mavisi + turuncu/pembe alarm ışığı; dev 3B zil + bildirim yığını (`sablon/zil_v3.py`)
+- 04.12 Hepsi tek PDKS'de: açık zemin, merkez şeması (reklam görseli)
 
 ## Sponsorlu reklam: "Hepsi tek bir PDKS'de" (27.11.2026)
 `sablon/reklam_hepsi.py` üç ayrı tasarım üretir (her biri 4:5 gönderi + 9:16 hikâye), çıktılar `reklam/` klasöründe:
