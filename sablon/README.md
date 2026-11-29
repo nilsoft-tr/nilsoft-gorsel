@@ -72,3 +72,14 @@ Mustafa'nın isteği: "Instagram için daha da değişik şeyler; her modül res
 00 kapak (lacivert, renkli karolar) · 01 QR ile giriş-çıkış (antrasit + neon yeşil; konum, sahte GPS, saat değiştirme kontrolü) · 02 Saha Personeli Modu (petrol + mercan; konumun adıyla kayıt) · 03 Personel Mobil (açık mint) · 04 Yönetici Mobil (gece mavisi + camgöbeği) · 05 Dinamik QR (bordo + altın; 10 sn'de bir yenilenir) · 06 Patron Ekranı (turuncu; gerçek ekran) · 07 SGK Raporları (kâğıt + kırmızı mühür) · 08 Servis Planlama (kobalt + sarı; gerçek harita) · 09 Yıllık İzin Planlama (turkuaz + kum) · 10 Vardiya Planlama (açık zemin, üç vardiya rengi).
 Kod: `sablon/hikaye_seri.py` + `sablon/seri2.py` (yanında `izin_v3.py`, logolar, `patron_ekrani.png`, `servis_harita.png` ve `pip install qrcode` gerekir). Telefon, tablet ve çizelge ekranları temsilî çizimdir; Mustafa gerçek ekran görüntüsü gönderirse onunla değiştirilir.
 Bu kareler Mustafa onay vermeden planlanmaz; yalnız o isterse hikâye olarak (type STORY) yayınlanır.
+
+## Sponsorlu reklam konseptleri (29.11.2026) — `reklam2/`
+Mustafa'nın isteği: "görenin ilgisini çekip programı aldırtacak kadar güzel." Modül kartı değil, dert sorusuyla açılan tek mesajlı reklamlar. Her biri 9:16 hikâye (`*_hikaye.png`) ve 4:5 gönderi (`*_gonderi.png`; hikâyenin y=285..1635 kırpımı, önemli içerik 341..1590 arasında):
+R1 "Kapıdaki QR'ın fotoğrafını atsana" → Dinamik QR, kod 10 saniyede bir değişir (sohbet balonları + kırmızı bant) ·
+R2 "Puantaj hâlâ Excel'de mi?" → önce/sonra (bozuk tablo, yapışkan notlar → kendiliğinden hazır) ·
+R3 "Servis listesi her sabah kriz mi?" → gerçek harita, yol levhası ·
+R4 "Şu an içeride kaç kişi var?" → Patron Ekranı gerçek görüntü, dev rakam ·
+R5 "Evden 'işyerindeyim' diyen var mı?" → sahte GPS ve saat kontrolü, ikaz bandı ·
+R6 "Temmuzda herkes izinde. Üretim kimde?" → takvimde aynı hafta 5 kişi.
+Kod: `sablon/reklam2.py` (hikaye_seri.py yardımcılarını kullanır; Caveat yazı tipi gerekir). Bunları Mustafa sponsorlu olarak kendisi paylaşır; o istemeden Metricool'a planlanmaz.
+Reklam üslubu kuralı: önce müşterinin derdi (soru), sonra tek cümle çözüm, gerçek ekran varsa o, en altta "Ücretsiz demo". "Hile imkânsız" gibi kesin iddia yazılmaz.
