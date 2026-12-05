@@ -86,3 +86,10 @@ R5 "Evden 'işyerindeyim' diyen var mı?" → sahte GPS ve saat kontrolü, ikaz 
 R6 "Temmuzda herkes izinde. Üretim kimde?" → takvimde aynı hafta 5 kişi.
 Kod: `sablon/reklam2.py` (hikaye_seri.py yardımcılarını kullanır; Caveat yazı tipi gerekir). Bunları Mustafa sponsorlu olarak kendisi paylaşır; o istemeden Metricool'a planlanmaz.
 Reklam üslubu kuralı: önce müşterinin derdi (soru), sonra tek cümle çözüm, gerçek ekran varsa o, en altta "Ücretsiz demo". "Hile imkânsız" gibi kesin iddia yazılmaz.
+
+## Dikey video (YouTube Shorts / Instagram Reels) — `video/` (05.12.2026)
+İlk örnek: `video/2026-12-05_qr_fotografi_short.mp4` (1080x1920, 30 fps, 18 sn, AAC ses). Kod: `sablon/qr_video.py`.
+Yöntem: tek HTML sayfa + saf `render(t)` fonksiyonu; Playwright her kareyi JPEG (kalite 92) olarak alır, ffmpeg'e boruyla verir (libx264, crf 18, veryfast, yuv420p); ses efektleri numpy ile sentezlenir (müzik yok), `-c:v copy` ile eklenir.
+Akış: sohbet balonları (0–3 sn) → kırmızı "Artık işe yaramaz" bandı + sarsıntı (4 sn) → "Kod 10 saniyede bir değişir" → tablet QR ekranında geri sayım ve kodun değişmesi, eski fotoğrafa "GEÇERSİZ" mührü (7–13 sn) → yeşil son kart, "Ücretsiz demo" (14–18 sn).
+Güvenli alan: önemli içerik y=200..1560 arası (Reels/Shorts arayüzü altı ve sağ alt köşeyi kapatır).
+YouTube'a planlamak için Metricool'da YouTube bağlı olmalı (05.12'de yalnız Instagram bağlıydı).
