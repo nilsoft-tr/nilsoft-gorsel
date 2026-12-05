@@ -93,3 +93,11 @@ Yöntem: tek HTML sayfa + saf `render(t)` fonksiyonu; Playwright her kareyi JPEG
 Akış: sohbet balonları (0–3 sn) → kırmızı "Artık işe yaramaz" bandı + sarsıntı (4 sn) → "Kod 10 saniyede bir değişir" → tablet QR ekranında geri sayım ve kodun değişmesi, eski fotoğrafa "GEÇERSİZ" mührü (7–13 sn) → yeşil son kart, "Ücretsiz demo" (14–18 sn).
 Güvenli alan: önemli içerik y=200..1560 arası (Reels/Shorts arayüzü altı ve sağ alt köşeyi kapatır).
 YouTube'a planlamak için Metricool'da YouTube bağlı olmalı (05.12'de yalnız Instagram bağlıydı).
+
+## Sponsorlu reklam: "PDKS seçerken bu 5 şeye bakın" (05.12.2026) — `reklam3/`
+Mustafa'nın isteği: QR kod ekranı + KVKK uyumlu, puantaj hesaplama, kolay kullanım, uyarı ekranı, ay sonu kapanış kontrolü.
+- `pdks_5_sey_reels.mp4`: 1080x1920, 22 sn, ses efektli (müzik yok). Açılış sorusu → 5 sahne (her biri ayrı renk: lacivert, mavi, turuncu, yeşil, mor) → "nilSOFT PDKS'de beşi de var" + demo kartı.
+- `qr_kvkk_gonderi.png` (4:5) ve `qr_kvkk_hikaye.png` (9:16): "QR ile giriş-çıkış, KVKK uyumlu" başlıklı sabit görseller.
+Doğrulanmış içerik: ay sonu kapanış sihirbazının 6 adımı (eksik hareketler, vardiya kontrolü, hesaplanmamış günler, kontrol raporu, dönemi kilitle, bordroya aktar; kilitlenen ay değiştirilemez), uyarı zili (kırmızı acil / sarı dikkat / mavi bilgi; devamsızlık + tutanak, deneme süresi, 270 saat FM sınırı), Ctrl+K arama, verilerin müşterinin kendi sunucusunda kalması.
+"KVKK uyumlu" ifadesi Mustafa'nın isteğiyle kullanıldı; gerekçe olarak "biyometrik veri tutulmaz" ve "veriler kendi sunucunuzda" yanına yazıldı.
+Kod: `sablon/reklam3.py` (kare / video / sabit modları).
