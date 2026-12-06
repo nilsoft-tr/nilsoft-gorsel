@@ -55,6 +55,9 @@ Palet günlüğü (arka arkaya aynı palet kullanma, yenisini buraya ekle):
 - 30.11 Hepsi tek PDKS'de: sarı-siyah (reklam görseli)
 - 02.12 Uyarı Zili: gece mavisi + turuncu/pembe alarm ışığı; dev 3B zil + bildirim yığını (`sablon/zil_v3.py`)
 - 04.12 Hepsi tek PDKS'de: açık zemin, merkez şeması (reklam görseli)
+- 07.12 Ay sonu kapanışı: petrol + mercan; sihirbaz penceresi (6 adım) + 6/6 halkası (`sablon/hafta_1207.py`)
+- 09.12 Mobil QR + konum: antrasit + neon yeşil; tek telefon kahraman + yüzen etiketler (sahte GPS, sunucu saati, dinamik QR)
+- 11.12 Yönetici Ekranı: bordo + altın; gerçek ekran görüntülü 3B TV + dev rakam (%97)
 
 ## Sponsorlu reklam: "Hepsi tek bir PDKS'de" (27.11.2026)
 `sablon/reklam_hepsi.py` üç ayrı tasarım üretir (her biri 4:5 gönderi + 9:16 hikâye), çıktılar `reklam/` klasöründe:
