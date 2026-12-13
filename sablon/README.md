@@ -58,6 +58,9 @@ Palet günlüğü (arka arkaya aynı palet kullanma, yenisini buraya ekle):
 - 07.12 Ay sonu kapanışı: petrol + mercan; sihirbaz penceresi (6 adım) + 6/6 halkası (`sablon/hafta_1207.py`)
 - 09.12 Mobil QR + konum: antrasit + neon yeşil; tek telefon kahraman + yüzen etiketler (sahte GPS, sunucu saati, dinamik QR)
 - 11.12 Yönetici Ekranı: bordo + altın; gerçek ekran görüntülü 3B TV + dev rakam (%97)
+- 14.12 Görevli mesai / yol yardımı: kobalt + limon sarısı; önce→sonra akışı (görev kaydı → 4 ayrı kalem karosu) (`sablon/hafta_1214.py`)
+- 16.12 İK ipucu "Yıllık izin kaç gün?": açık kum + petrol yeşili, mercan vurgu; dev rakam merdiveni 14/20/26 (İş K. md. 53) + bakiye şeridi
+- 18.12 Cihaz + çoklu lokasyon: gece moru + magenta→turuncu; 3 adres kutusu → kesik çizgiler → "Son okutmalar" penceresi
 
 ## Sponsorlu reklam: "Hepsi tek bir PDKS'de" (27.11.2026)
 `sablon/reklam_hepsi.py` üç ayrı tasarım üretir (her biri 4:5 gönderi + 9:16 hikâye), çıktılar `reklam/` klasöründe:
