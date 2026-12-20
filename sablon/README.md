@@ -61,6 +61,9 @@ Palet günlüğü (arka arkaya aynı palet kullanma, yenisini buraya ekle):
 - 14.12 Görevli mesai / yol yardımı: kobalt + limon sarısı; önce→sonra akışı (görev kaydı → 4 ayrı kalem karosu) (`sablon/hafta_1214.py`)
 - 16.12 İK ipucu "Yıllık izin kaç gün?": açık kum + petrol yeşili, mercan vurgu; dev rakam merdiveni 14/20/26 (İş K. md. 53) + bakiye şeridi
 - 18.12 Cihaz + çoklu lokasyon: gece moru + magenta→turuncu; 3 adres kutusu → kesik çizgiler → "Son okutmalar" penceresi
+- 21.12 İK ipucu "Kaç saat çalıştırabilirim?": domates kırmızısı + krem; karo ızgarası (45 / 11 / 270 / 7,5 / 11 saat + siyah nilSOFT karosu) (`sablon/hafta_1221.py`)
+- 23.12 Kolay geçiş / veri taşıma: koyu zeytin + şeftali; Excel kâğıdı → "Excel'den Aktarım" eşleştirme penceresi + 3 adım
+- 25.12 Personel kartı: açık lavanta + indigo→mercan; 3B eğik personel kartı (ay ısı haritası + zaman çizelgesi) + Ctrl+K arama çubuğu
 
 ## Sponsorlu reklam: "Hepsi tek bir PDKS'de" (27.11.2026)
 `sablon/reklam_hepsi.py` üç ayrı tasarım üretir (her biri 4:5 gönderi + 9:16 hikâye), çıktılar `reklam/` klasöründe:
